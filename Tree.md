@@ -6,6 +6,7 @@ Techniques:
   - pre-order traversal = top-down DFS [__298__]
   - post-order traversal = bottom-up DFS [__124__, __298__, __366__]
 - Morris Traversal to reduce space complexity to constant [__99__]
+- BFS: queue + length of queue to decide when to append the level result [__107__]
 - We can use the "height" property of tree to categorize nodes. Leaves have height 0 [__366__]
 
 
