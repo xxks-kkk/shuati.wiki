@@ -12,9 +12,11 @@ Techniques:
 - Morris Traversal to reduce space complexity to constant [__99__]
 - BFS: queue + length of queue to decide when to append the level result [__107__]
 - We can use the "height" property of tree to categorize nodes. Leaves have height 0 [__366__]
+- DFS traversal and return vector of something (the same idea as top-down DFS but the tricky part is to construct
+result vecotr)[__257__]
 
 
 Common problems:
 
 - in-order, pre-order, post-order traversal (recursive, iterative) [__144__, __145__]
-- bottom-up DFS
+- DFS [__257__, __298__, __124__, __366__]
