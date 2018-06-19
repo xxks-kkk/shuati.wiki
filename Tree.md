@@ -1,4 +1,4 @@
-Techniques:
+## Techniques:
 
 - Use recursive definition of binary tree
 - Use the properties of three traversal ways
@@ -14,9 +14,10 @@ Techniques:
 - We can use the "height" property of tree to categorize nodes. Leaves have height 0 [__366__]
 - DFS traversal and return vector of something (the same idea as top-down DFS but the tricky part is to construct
 result vecotr)[__257__]
+- BST definition (see 98 about the technique; see 333 for the common pitfall) [__98__, __333__]
 
 
-Common problems:
+## Common problems:
 
 - in-order, pre-order, post-order traversal (recursive, iterative) [__144__, __145__, __669__]
 - DFS [__257__, __298__, __124__, __366__]
