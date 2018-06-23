@@ -21,3 +21,4 @@ result vecotr)[__257__]
 
 - in-order, pre-order, post-order traversal (recursive, iterative) [__144__, __145__, __669__]
 - DFS [__257__, __298__, __124__, __366__]
+- valid BST [__98__, __333__]
