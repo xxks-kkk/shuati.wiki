@@ -1,0 +1,1 @@
+- Use stacks to access nodes in the reverse order [__234__, __369__, __206__]
